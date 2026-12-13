@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Sign Up | Knorr-don Ramsay</title>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+	<header class="banner">
+		<a href="index.html"><img src="logo.png" alt="Knorr-don Ramsay logo" class="logo"></a>
+	</header>
+
+	<nav class="navbar">
+		<ul class="nav-links">
+			<li><a href="index.html">Home</a></li>
+			<li><a href="recipes.html">Recipes</a></li>
+			<li><a href="products.html">Products</a></li>
+		</ul>
+	</nav>
+
+	<main class="content account-page">
+		<section class="account-card" aria-labelledby="signup-title">
+			<div class="account-heading">
+				<span class="account-kicker">SARAP NANG SAMA-SAMA</span>
+				<h1 id="signup-title">Create Your Account</h1>
+				<p>Save your favorite Filipino recipes and join the Knorr-don Ramsay kitchen.</p>
+			</div>
+
+			<form class="account-form" id="signup-form">
+				<label for="full-name">Full name</label>
+				<input id="full-name" name="full-name" type="text" autocomplete="name" required>
+
+				<label for="email">Email address</label>
+				<input id="email" name="email" type="email" autocomplete="email" required>
+
+				<label for="password">Password</label>
+				<input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+
+				<label class="checkbox-row" for="updates">
+					<input id="updates" name="updates" type="checkbox">
+					<span>Send me recipe ideas and cooking tips.</span>
+				</label>
+
+				<button type="submit">Create Account</button>
+				<p class="form-message" id="signup-message" role="status"></p>
+			</form>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<ul class="nav-links">
+			<li><a href="about.html">About Us</a></li>
+			<li><a href="contact.html">Contact Us</a></li>
+		</ul>
+	</footer>
+</div>
+
+<script>
+	document.getElementById("signup-form").addEventListener("submit", function (event) {
+		event.preventDefault();
+		const message = document.getElementById("signup-message");
+		message.textContent = "Welcome to the kitchen! Redirecting...";
+		setTimeout(function () {
+			window.location.href = "index.html";
+		}, 800);
+	});
+</script>
+</body>
+</html>

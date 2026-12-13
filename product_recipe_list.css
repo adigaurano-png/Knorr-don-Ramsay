@@ -1,0 +1,218 @@
+
+.content {
+    text-align: center;
+}
+
+.content .upper-header {
+    color: #176b3a;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.content .mid-header {
+    color: #176b3a;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.product-info-layout {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.nutrition-sidebar {
+    position: static;
+    top: 180px;
+    right: 0;
+
+    background-color: #f0f7f1;
+    padding: 20px;
+    border-radius: 10px 0 0 10px;
+    width: 280px;
+    box-sizing: border-box;
+    border: none;
+    z-index: 10;
+    color: #176b3a;
+
+}
+.nutrition-sidebar h2 {
+    color: #176b3a;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.nutrition-sidebar table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.nutrition-sidebar th,
+.nutrition-sidebar td {
+    padding: 10px 5px;
+    text-align: left;
+    border-bottom: 1px solid #cccccc;
+}
+
+.nutrition-sidebar th {
+    color: #176b3a;
+}
+
+.nutrition-sidebar td:last-child {
+    text-align: right;
+}
+
+.about-the-product {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+}
+
+.about-the-product li:first-child {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.about-the-product img {
+    width: 500px;
+    height: 500px;
+    object-fit: contain;
+}
+
+.product-description {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.product-label {
+    font-size: 26px;
+    font-weight: bold;
+    color: #176b3a;
+    text-align: left
+}
+
+.product-caption {
+    font-size: 15px;
+    color: #6fa886;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.about-the-product table {
+    border-collapse: collapse;
+    min-width: 250px;
+    color: #176b3a;
+}
+
+.about-the-product th,
+.about-the-product td {
+    padding: 10px 15px;
+    text-align: left;
+    border-bottom: 3px solid #6fa886;
+}
+
+.horizontal-break {
+    border: none;
+    height: 1px;
+    background-color: #176b3a;
+    margin: 40px auto;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.recipe-list {
+    display: none;
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 1000px;
+    background-color: transparent;
+}
+
+.recipe-list:target {
+    display: block;
+}
+
+.related-recipes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.related-recipes li {
+    background-color: #176b3a;
+    border-radius: 10px;
+    overflow: hidden;
+    padding: 12px;
+    transition: transform 0.2s ease;
+}
+
+.related-recipes li:hover {
+    transform: translateY(-5px);
+}
+
+.about-the-product img {
+    transition: transform 0.3s ease;
+}
+
+.about-the-product li:hover img {
+    transform: scale(1.05);
+}
+
+.related-recipes a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.related-recipes img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.related-recipes a:hover {
+    color: #d5f0dc;
+}
+
+.sinigang-mix-recipes .related-recipes {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.shrimp-cubes-recipes .related-recipes {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+@media (max-width: 650px) {
+    .related-recipes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .related-recipes {
+        grid-template-columns: 1fr;
+    }
+}
+
